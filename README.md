@@ -109,3 +109,7 @@ make test lint
 
 The sensor, the ingest-time actor analysis and the evaluation scripts of the
 full project are intentionally not part of this repository.
+
+## Acknowledgements
+
+This work is a result of the VIGILANT project (Ref. PID2024-161902OB-I00), funded by MICIU/AEI/10.13039/501100011033 (Spanish Ministry of Science, Innovation and Universities) and the project NetSEA-GPT (C-ING-300-UGR23) funded by Consejería de Universidad, Investigación e Innovación and the European Union through the ERDF Andalusia Program 2021-2027
